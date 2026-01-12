@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>FlowSim Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>🚦 FlowSim Traffic Simulation</h1>
+    <p class="subtitle">Traffic Flow Simulation Input Panel</p>
+
+    <div class="form-box">
+        <input type="number" id="arrival_rate" placeholder="Arrival Rate">
+        <input type="number" id="green_time" placeholder="Green Time">
+        <input type="number" id="red_time" placeholder="Red Time">
+        <input type="number" id="simulationDuration" placeholder="Simulation Duration">
+        <input type="number" id="vehicles_Arrived" placeholder="Vehicles Arrived">
+        <input type="number" id="vehicles_passed" placeholder="Vehicles Passed">
+        <input type="number" step="0.1" id="average_waiting_time" placeholder="Average Waiting Time">
+        <input type="number" id="max_queue_length" placeholder="Max Queue Length">
+
+        <div class="buttons">
+            <button onclick="submitData()">🚀 Submit</button>
+            <button class="reset-btn" onclick="clearForm()">♻ Reset</button>
+        </div>
+    </div>
+
+    <pre id="response"></pre>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
